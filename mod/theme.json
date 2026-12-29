@@ -1,0 +1,13 @@
+{
+  "id": "essentials-close-dash",
+  "name": "Essentials Close Dash",
+  "description": "Dash closes an open Essential instead of deleting it",
+  "homepage": "https://github.com/elianrichard/zen-essential-close/tree/main/mod",
+  "style": { "chrome": "chrome.css" },
+  "readme": "https://raw.githubusercontent.com/elianrichard/zen-essential-close/main/mod/readme.md",
+  "author": "elianrichard",
+  "version": "1.0.0",
+  "tags": ["essentials", "tabs"],
+  "fork": ["zen"],
+  "ai": "yes"
+}

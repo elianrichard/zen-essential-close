@@ -18,5 +18,9 @@ Limits:
 
 Test (headless Zen, throwaway profile): `python3 test/verify.py`
 
-Install: `python3 install.py "<profile folder>"` (folder path is in `about:profiles`).
-Uninstall: remove the mod in Settings > Zen Mods.
+Install, either way:
+- **Sine:** add this mod from its GitHub repository. Not yet tested with Sine.
+- **Without Sine:** download the repository and run `python3 install.py "<profile folder>"` from its root
+  (folder path is in `about:profiles`), then switch the mod off and on in Settings > Zen Mods.
+
+Uninstall: remove the mod on the page where you installed it.
