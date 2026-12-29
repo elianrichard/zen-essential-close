@@ -1,0 +1,44 @@
+/* Essentials: dash to close (unload), never an X.
+ *
+ * Zen loads mod CSS as a user stylesheet, so every declaration needs
+ * !important to win over Zen's own rules. The #navigator-toolbox prefix
+ * out-ranks other mods that also use !important.
+ */
+
+/* Never offer delete on an Essential. */
+#navigator-toolbox .tabbrowser-tab[zen-essential="true"] .tab-close-button {
+  display: none !important;
+}
+
+#navigator-toolbox .tabbrowser-tab[zen-essential="true"] > .tab-stack > .tab-content {
+  position: relative !important;
+
+  /* Keep the favicon visible while hovering. */
+  & > .tab-icon-stack {
+    display: revert !important;
+  }
+}
+
+/* Show the dash only if the close behavior really unloads the tab.
+ * With "close" the same button would delete the Essential. */
+@media (-moz-pref("zen.pinned-tab-manager.close-shortcut-behavior", "reset-unload-switch")) or
+  (-moz-pref("zen.pinned-tab-manager.close-shortcut-behavior", "unload-switch")) {
+  #navigator-toolbox .tabbrowser-tab[zen-essential="true"]:not([pending]):hover > .tab-stack > .tab-content > .tab-reset-button {
+    --zen-tab-button-line-length: 8px !important;
+    display: block !important;
+    visibility: visible !important;
+    position: absolute !important;
+    top: 2px !important;
+    left: 2px !important;
+    width: 16px !important;
+    height: 16px !important;
+    min-width: 0 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    border-radius: 50% !important;
+    color: light-dark(#1c1b22, #fbfbfe) !important;
+    background: light-dark(#ffffff, #52525e) !important;
+    box-shadow: 0 0 2px rgba(0, 0, 0, 0.4) !important;
+    z-index: 2 !important;
+  }
+}
