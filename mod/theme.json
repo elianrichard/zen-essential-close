@@ -5,6 +5,7 @@
   "homepage": "https://github.com/elianrichard/zen-essential-close/tree/main/mod",
   "style": { "chrome": "chrome.css" },
   "readme": "https://raw.githubusercontent.com/elianrichard/zen-essential-close/main/mod/readme.md",
+  "image": "https://raw.githubusercontent.com/elianrichard/zen-essential-close/main/mod/image.png",
   "author": "elianrichard",
   "version": "1.0.0",
   "tags": ["essentials", "tabs"],
